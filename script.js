@@ -1,7 +1,6 @@
 /* ---------- 1. SETTINGS ---------- */
 
-const onMyComputer = ['localhost', '127.0.0.1', ''].includes(location.hostname);
-const API_URL = onMyComputer ? 'http://localhost:3000' : 'https://YOUR-BACKEND.onrender.com';
+const API_URL = onMyComputer ? 'http://localhost:3000' : 'https://YOUR-RENDER-URL.onrender.com';
 
 const FRESHNESS = ['Fresh Harvest', 'Sell Soon', 'Sold Out'];
 

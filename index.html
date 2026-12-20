@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HarvestLink Board</title>
+
+    <!-- Fonts from Google -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;1,500&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- == TOP MENU (header) == -->
+    <header class="wrap">
+      <a class="brand" href="#home"
+        ><i></i><span>HARVESTLINK<small>BOARD</small></span></a
+      >
+      <button id="menu" aria-expanded="false">Menu</button>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#listings">Marketplace</a>
+        <a href="#markets">Price Board</a>
+        <a href="#guides">Learning Hub</a>
+        <a href="#about">About Us</a>
+      </nav>
+
+      <div class="account" id="account"></div>
+    </header>
+
+    <!-- ============ PAGE 1: HOME ============ -->
+    <main id="page-home" class="page">
+      <section class="wrap hero">
+        <div>
+          <span class="tag">✦&nbsp; GROWING GHANA, TOGETHER</span>
+          <h1>Better prices.<br />Smarter harvests.<br /><em>Less waste.</em></h1>
+          <p>
+            Connecting farmers directly to buyers while helping reduce post-harvest losses through better
+            market information and practical education.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#listings">Explore Marketplace ↗</a
+            ><a class="btn alt" href="#signup">Join HarvestLink</a>
+          </div>
+          <div class="note"><b>● ● ●</b><span class="muted">Built for the people who feed Ghana</span></div>
+        </div>
+
+        <img src="assets/hero.png" alt="Two farmers harvesting tomatoes and greens" />
+        <div class="board">
+          <strong>Today’s prices</strong>
+          <div>
+            <span>Tomatoes<b>GHS 450</b></span
+            ><span>Maize<b>GHS 320</b></span
+            ><span>Cassava<b>GHS 180</b></span
+            ><span>Plantain<b>GHS 220</b></span>
+          </div>
+          <a class="btn" href="#listings">Explore marketplace</a>
+        </div>
+      </section>
+
+      <section class="wrap block" id="marketplace">
+        <div class="head">
+          <div>
+            <p class="eyebrow">FRESH FROM THE FARM</p>
+            <h2>Featured produce</h2>
+            <p>Quality produce from trusted farmers across Ghana.</p>
+          </div>
+          <a class="link" href="#listings">View all listings →</a>
+        </div>
+        <div class="grid four">
+          <article class="card">
+            <img src="assets/tomatoes.jpg" alt="Fresh tomatoes" />
+            <div class="body">
+              <h3>Fresh tomatoes</h3>
+              <p class="muted">⌖ Techiman, Bono East</p>
+              <p class="price"><b>GHS 450</b>per crate</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/maize.jpg" alt="Yellow maize" />
+            <div class="body">
+              <h3>Yellow maize</h3>
+              <p class="muted">⌖ Ejura, Ashanti</p>
+              <p class="price"><b>GHS 320</b>per bag</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/cassava.jpg" alt="Fresh cassava" />
+            <div class="body">
+              <h3>Fresh cassava</h3>
+              <p class="muted">⌖ Ho, Volta</p>
+              <p class="price"><b>GHS 180</b>per bag</p>
+            </div>
+          </article>
+          <article class="card">
+            <img
+              src="assets/plantain.png"
+              onerror="this.onerror=null;this.src='assets/cassava.jpg'"
+              alt="Green plantain"
+            />
+            <div class="body">
+              <h3>Green plantain</h3>
+              <p class="muted">⌖ Kumasi, Ashanti</p>
+              <p class="price"><b>GHS 220</b>per bunch</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="wrap stats">
+        <div><b>2,400+</b><span>Active Listings</span></div>
+        <div><b>8,500+</b><span>Registered Farmers</span></div>
+        <div><b>3,200+</b><span>Buyers Connected</span></div>
+        <div><b>120+</b><span>Educational Guides</span></div>
+      </div>
+
+      <section class="wrap block soft">
+        <div class="head">
+          <div>
+            <p class="eyebrow">SIMPLE, FROM FARM TO MARKET</p>
+            <h2>A better way to trade</h2>
+            <p>Everything you need to move produce with confidence.</p>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="card pad">
+            <div class="top"><span class="sym">＋</span>01</div>
+            <h3>List Produce</h3>
+            <p class="muted">
+              Share what you have, set your price and reach buyers looking for fresh produce.
+            </p>
+          </div>
+          <div class="card pad">
+            <div class="top"><span class="sym">⌕</span>02</div>
+            <h3>Discover Markets</h3>
+            <p class="muted">Explore current prices and find the right market for your harvest.</p>
+          </div>
+          <div class="card pad">
+            <div class="top"><span class="sym">↗</span>03</div>
+            <h3>Connect and Trade</h3>
+            <p class="muted">Connect directly, agree on the details and grow your business.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap block" id="popular-markets">
+        <div class="head">
+          <div>
+            <p class="eyebrow">LOCAL INSIGHTS, BETTER DECISIONS</p>
+            <h2>Popular Ghanaian markets</h2>
+            <p>Discover trading hubs and see where opportunity is growing.</p>
+          </div>
+          <a class="link" href="#markets">Explore markets →</a>
+        </div>
+        <div class="grid">
+          <a class="card pad" href="#markets"
+            ><span class="eyebrow">⌖ BONO EAST</span>
+            <h3>Techiman Market</h3>
+            <p class="muted">A vibrant hub for fresh produce and grains.</p>
+            <p class="count">342 listings</p></a
+          >
+          <a class="card pad" href="#markets"
+            ><span class="eyebrow">⌖ GREATER ACCRA</span>
+            <h3>Makola Market</h3>
+            <p class="muted">Connecting growers with the heart of Accra.</p>
+            <p class="count">286 listings</p></a
+          >
+          <a class="card pad" href="#markets"
+            ><span class="eyebrow">⌖ ASHANTI</span>
+            <h3>Kejetia Market</h3>
+            <p class="muted">A major destination for food and everyday trade.</p>
+            <p class="count">198 listings</p></a
+          >
+        </div>
+      </section>
+
+      <section class="wrap block soft" id="learn">
+        <div class="head">
+          <div>
+            <p class="eyebrow">KNOWLEDGE THAT GOES FURTHER</p>
+            <h2>Grow more. Waste less.</h2>
+            <p>Practical guidance to help every harvest go further.</p>
+          </div>
+          <a class="link" href="#guides">Visit Learning Hub →</a>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <img src="assets/tomatoes.jpg" alt="Storing tomatoes" />
+            <div class="body">
+              <p class="eyebrow">STORAGE • 5 min read</p>
+              <h3>Keep tomatoes fresher for longer</h3>
+              <a class="link" href="#guides">Read article →</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/drying.jpg" alt="Drying maize" />
+            <div class="body">
+              <p class="eyebrow">POST-HARVEST • 7 min read</p>
+              <h3>A practical guide to drying maize</h3>
+              <a class="link" href="#guides">Read article →</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/handling.jpg" alt="Handling plantain" />
+            <div class="body">
+              <p class="eyebrow">FARMING TIPS • 4 min read</p>
+              <h3>Handling plantain after harvest</h3>
+              <a class="link" href="#guides">Read article →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap block">
+        <div class="head">
+          <div>
+            <p class="eyebrow">ROOTED IN COMMUNITY</p>
+            <h2>Good things grow together</h2>
+            <p>Real stories from the people behind our food system.</p>
+          </div>
+        </div>
+        <div class="grid">
+          <figure class="card pad quote">
+            <span class="stars">★★★★★</span>
+            <blockquote>
+              “I can see what buyers are looking for and make better decisions before I take my tomatoes to
+              market.”
+            </blockquote>
+            <figcaption class="muted">
+              <strong>Akosua Mensah</strong><br />Tomato farmer · Bono East
+            </figcaption>
+          </figure>
+          <figure class="card pad quote">
+            <span class="stars">★★★★★</span>
+            <blockquote>
+              “Finding fresh produce directly from farmers has made our sourcing simpler and more reliable.”
+            </blockquote>
+            <figcaption class="muted"><strong>Kwame Asante</strong><br />Produce buyer · Accra</figcaption>
+          </figure>
+          <figure class="card pad quote">
+            <span class="stars">★★★★★</span>
+            <blockquote>
+              “The storage tips helped me take better care of my harvest and reduce what I lose after
+              picking.”
+            </blockquote>
+            <figcaption class="muted"><strong>Abena Owusu</strong><br />Farmer · Ashanti</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ PAGE 2: ABOUT US ============ -->
+    <main id="page-about" class="page" hidden>
+      <section class="wrap abhero">
+        <p>ABOUT HARVESTLINK BOARD</p>
+        <h1>Transforming Agriculture Through Better Connections.</h1>
+        <p>A stronger food system starts with the people who grow, trade and share knowledge.</p>
+        <p>OUR STORY ↓</p>
+      </section>
+      <section class="wrap block">
+        <div class="head">
+          <div>
+            <p class="eyebrow">WHY WE EXIST</p>
+            <h2>Rooted in a better future</h2>
+            <p>We believe better connections can create lasting value across agriculture.</p>
+          </div>
+        </div>
+        <div class="grid two">
+          <div class="card pad">
+            <span class="eyebrow">OUR MISSION</span>
+            <h3>Make opportunity more accessible</h3>
+            <p class="muted">
+              To connect farmers directly with buyers and practical knowledge, helping them make informed
+              decisions and get more value from every harvest.
+            </p>
+          </div>
+          <div class="card pad">
+            <span class="eyebrow">OUR VISION</span>
+            <h3>A thriving, connected food system</h3>
+            <p class="muted">
+              A Ghana where farmers can reach fairer markets, good food goes further and agricultural
+              communities have the tools to prosper.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block soft split">
+        <div class="farm" role="img" aria-label="Farmer selling tomatoes at a market"></div>
+        <div>
+          <p class="eyebrow">THE CHALLENGE</p>
+          <h2>A harvest deserves a fair chance.</h2>
+          <p class="muted">
+            For many farmers, knowing where to sell and what price to expect is not always easy. Limited
+            visibility into farmgate prices can make it harder to negotiate and plan with confidence.
+          </p>
+          <p class="muted">
+            At the same time, gaps in storage, handling and market access can lead to valuable produce being
+            lost after harvest.
+          </p>
+          <p class="notebox">Better information. Stronger decisions.</p>
+        </div>
+      </section>
+      <section class="wrap block sol">
+        <p class="small">OUR SOLUTION</p>
+        <h2>One connected community. More possibilities.</h2>
+        <p>
+          HarvestLink brings farmers, buyers and educators together in one place, making it easier to discover
+          opportunities, share knowledge and move produce where it is needed.
+        </p>
+        <div class="grid">
+          <div>
+            <small>01</small>
+            <h3>Farmers</h3>
+            List produce and reach new buyers.
+          </div>
+          <div>
+            <small>02</small>
+            <h3>Buyers</h3>
+            Find produce and connect directly.
+          </div>
+          <div>
+            <small>03</small>
+            <h3>Educators</h3>
+            Share practical, useful knowledge.
+          </div>
+        </div>
+      </section>
+      <section class="wrap block">
+        <div class="head">
+          <div>
+            <p class="eyebrow">MADE FOR REAL IMPACT</p>
+            <h2>A better way forward</h2>
+            <p>Practical benefits for the people who keep our food system moving.</p>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="card pad">
+            <span class="eyebrow">01</span>
+            <h3>Better Market Access</h3>
+            <p class="muted">
+              Reach a wider network of buyers and make informed choices with clearer market information.
+            </p>
+            <a class="link" href="#listings">Explore marketplace →</a>
+          </div>
+          <div class="card pad">
+            <span class="eyebrow">02</span>
+            <h3>Reduced Produce Waste</h3>
+            <p class="muted">
+              Discover practical ways to handle, store and move produce so more of each harvest is put to use.
+            </p>
+            <a class="link" href="#guides">Discover resources →</a>
+          </div>
+          <div class="card pad">
+            <span class="eyebrow">03</span>
+            <h3>Agricultural Education</h3>
+            <p class="muted">
+              Build confidence with accessible guidance designed for everyday farming and post-harvest
+              challenges.
+            </p>
+            <a class="link" href="#guides">Visit learning hub →</a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block soft">
+        <div class="head">
+          <div>
+            <p class="eyebrow">FROM FARM TO MARKET</p>
+            <h2>How HarvestLink works</h2>
+            <p>Simple steps that turn better connections into better opportunities.</p>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="card pad">
+            <div class="top"><span class="sym">＋</span>01</div>
+            <h3>List Produce</h3>
+            <p class="muted">Farmers share what they have available and the details buyers need.</p>
+          </div>
+          <div class="card pad">
+            <div class="top"><span class="sym">⌕</span>02</div>
+            <h3>Discover Markets</h3>
+            <p class="muted">Explore listings, market information and useful learning resources.</p>
+          </div>
+          <div class="card pad">
+            <div class="top"><span class="sym">↗</span>03</div>
+            <h3>Connect and Trade</h3>
+            <p class="muted">Buyers and farmers connect directly to take the next step together.</p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block">
+        <div class="join">
+          <div>
+            <p class="eyebrow">GROW WITH US</p>
+            <h2>Join the HarvestLink Community.</h2>
+            <p class="muted">Together, we can create more opportunity and make every harvest go further.</p>
+          </div>
+          <a class="btn" href="#signup">Join HarvestLink ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===PRICE BOARD === -->
+    <main id="page-price-board" class="page" hidden>
+      <section class="pb-hero-wrap">
+        <div class="pb-hero">
+          <div class="pb-hero-text">
+            <p class="pb-eyebrow">HARVESTLINK PRICE BOARD</p>
+            <h1>Know the price.<br />Plan your next sale.</h1>
+            <p class="pb-hero-sub">
+              Compare produce prices across Ghanaian markets before you buy, sell or make the trip.
+            </p>
+            <span class="pb-pill">Live user listings</span>
+          </div>
+          <div class="pb-hero-img">
+            <img src="assets/hero.png" alt="Ghanaian market women selling fresh produce" />
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-main">
+        <div class="pb-intro">
+          <p class="pb-eyebrow green">COMPARE BY CROP AND MARKET</p>
+          <h2>Market prices</h2>
+          <p class="pb-intro-sub">
+            Compare indicative prices in Ghanaian cedis (GHS) from produce listings posted by farmers.
+          </p>
+        </div>
+
+        <div class="pb-card">
+          <div class="pb-controls">
+            <div class="pb-search">
+              <span class="pb-search-icon">⌕</span>
+              <input
+                id="pb-search"
+                type="text"
+                placeholder="Search by produce or market"
+                aria-label="Search by produce or market"
+              />
+            </div>
+
+            <select id="pb-region" aria-label="Filter by region">
+              <option value="">All regions</option>
+            </select>
+
+            <select id="pb-crop" aria-label="Filter by crop">
+              <option value="">All crops</option>
+            </select>
+
+            <button id="pb-clear" type="button" class="pb-clear">Clear filters</button>
+          </div>
+
+          <div class="pb-table-wrap">
+            <table class="pb-table">
+              <thead>
+                <tr>
+                  <th>Produce</th>
+                  <th>Market</th>
+                  <th>Region</th>
+                  <th>Unit</th>
+                  <th>Price (GHS)</th>
+                  <th>7-day change</th>
+                </tr>
+              </thead>
+              <tbody id="pb-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="pb-card-foot">
+            <span id="pb-count">Loading listings...</span>
+            <span>Based on farmer listings</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-bottom-wrap">
+        <div class="pb-callout">
+          <div>
+            <p class="pb-eyebrow green">BEFORE YOU TRADE</p>
+            <h3>Compare like for like.</h3>
+            <p>
+              Bag, crate and bunch sizes can vary. Confirm the quantity, grade and price with the seller
+              before you travel.
+            </p>
+          </div>
+          <a class="pb-callout-link" href="#guides">Explore market planning guides →</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- === PAGE 4: APP PAGES (drawn by script.js) === -->
+    <main id="page-app" class="page" hidden>
+      <p id="message" role="status"></p>
+      <div id="view"></div>
+    </main>
+
+    <!-- === FOOTER === -->
+    <footer class="wrap">
+      <div class="cols">
+        <div>
+          <strong>✦ HARVESTLINK BOARD</strong>
+          <p>Better connections for the people who grow, trade and nourish Ghana.</p>
+          <p>Instagram &nbsp; Facebook &nbsp; LinkedIn</p>
+        </div>
+        <div>
+          <strong>Explore</strong>
+          <a href="#listings">Marketplace</a>
+          <a href="#markets">Price Board</a>
+          <a href="#guides">Learning Hub</a>
+          <a href="#about">About Us</a>
+        </div>
+        <div>
+          <strong>Get involved</strong>
+          <a href="#signup">Join as a farmer</a>
+          <a href="#signup">Join as a buyer</a>
+          <a href="#signup">Get Started</a>
+        </div>
+        <div>
+          <strong>Contact</strong>
+          <a href="mailto:hello@harvestlink.com">hello@harvestlink.com</a>
+          <span>+233 30 000 0000</span>
+          <span>Accra, Ghana</span>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© 2025 HarvestLink Board. All rights reserved.</span>
+        <span>Privacy policy &nbsp;&nbsp; Terms of use</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

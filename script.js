@@ -1,9 +1,8 @@
 /* ---------- 1. SETTINGS ---------- */
-
 const onMyComputer = ['localhost', '127.0.0.1', ''].includes(location.hostname);
 const API_URL = onMyComputer
   ? 'http://localhost:3000'
-  : 'https://harvestlink-backend-xxxx.onrender.com'; // <-- your real Render URL, no /api at end
+  : 'postgresql://harvest_db_m4iv_user:2TJQSEqky1osumVmE8heWdZZcZKQnS3y@dpg-dcjvghavcj2c73fac0eg-a.ohio-postgres.render.com/harvest_db_m4iv';
 
 const FRESHNESS = ['Fresh Harvest', 'Sell Soon', 'Sold Out'];
 

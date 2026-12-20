@@ -1,6 +1,9 @@
 /* ---------- 1. SETTINGS ---------- */
 
-const API_URL = onMyComputer ? 'http://localhost:3000' : 'https://YOUR-RENDER-URL.onrender.com';
+const onMyComputer = ['localhost', '127.0.0.1', ''].includes(location.hostname);
+const API_URL = onMyComputer
+  ? 'http://localhost:3000'
+  : 'https://harvestlink-backend-xxxx.onrender.com'; // <-- your real Render URL, no /api at end
 
 const FRESHNESS = ['Fresh Harvest', 'Sell Soon', 'Sold Out'];
 
